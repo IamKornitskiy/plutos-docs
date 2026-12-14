@@ -1,0 +1,10 @@
+site:
+  title: Plutos
+  structure:
+    - type: space
+      key: space-user-guide
+      title: Руководство пользователя
+      path: guide
+      default: true
+      content:
+        directory: ./
